@@ -1,16 +1,15 @@
-# Competitive Analysis & Journey Map
-
-> **Module 2 · Lab 2 — ★ Deliverable 2.** Repo file `02-discovery/competitive-and-journey.md` — part of your submission.
-> Do the lab in the **Module 2 · Exercise 2 Guide** (linked from the Module 2 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **Competitive Analysis & Journey Map** slide of your Module 6 final deck. Builds on your `ai-synthesis.md` and your Module 1 `problem-hook.md`.
+# Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
-
-- **Role, who are you solving for?:** _(not filled in)_
-- **Goal, what is this user ultimately trying to achieve?:** _(not filled in)_
-- **Friction, the main barrier (moment of misery) stopping them:** _(not filled in)_
-- **External tools the user is forced to use:** _(not filled in)_
-- **The process, the 3–5 manual steps they take:** _(not filled in)_
-- **Core frustration, where the process feels most "broken":** _(not filled in)_
-- **The evidence, a quote or behavior from the research:** _(not filled in)_
-- **Journey map, a shareable link or the map file you committed:** _(not filled in)_
+- **Role, who are you solving for? (the specific user segment or profile):** A regional delivery driver responsible for completing dozens of time-sensitive residential and commercial stops per day under unpredictable physical and weather conditions
+- **Goal, what is this user ultimately trying to achieve?:** To complete their daily delivery manifest as quickly and safely as possible so they can finish their shift on time without operational delays
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** Standing on a customer’s doorstep in the pouring rain, holding a heavy package in one hand, and being forced to tap through three separate, slow-loading screens just to mark a single stop as delivered—ultimately giving up and texting his dispatcher instead 3. (Source: UXR-01 & BUG-2055)
+- **External tools, the outside platforms or tools the user is forced to use:** Personal SMS or WhatsApp
+Pre-printed route sheets kept as a manual backup
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1) App Abandonment on the Doorstep
+2) Manual Paper Manifest Logging
+3) External Status Notification via WhatsApp
+4) Dispatcher Manual Override of the RouteLogic app
+- **Core frustration, the exact moment the process feels most “broken”:** Diego abandons the app because it ignores his physical environment (rain, physical strain, weak signal)
+- **The evidence, a specific quote or behavior from the research that proves this:** "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** file:///C:/Users/CHVAN46/Downloads/routelogic_future_journey.html
