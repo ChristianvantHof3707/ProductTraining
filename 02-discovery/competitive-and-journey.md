@@ -12,4 +12,6 @@ Pre-printed route sheets kept as a manual backup
 4) Dispatcher Manual Override of the RouteLogic app
 - **Core frustration, the exact moment the process feels most “broken”:** Diego abandons the app because it ignores his physical environment (rain, physical strain, weak signal)
 - **The evidence, a specific quote or behavior from the research that proves this:** "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** file:///C:/Users/CHVAN46/Downloads/routelogic_future_journey.html
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 
+
+
