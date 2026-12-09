@@ -14,4 +14,5 @@ M4: Background Proof-of-Delivery Photo Queue
 ## Prompt-to-prototype sprint
 - **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** Nothing
 - **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** _(not filled in)_
-Prototype.png
+
+!prototype.png
