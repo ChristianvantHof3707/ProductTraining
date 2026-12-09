@@ -40,3 +40,5 @@
 ### ✂ Cut List
 - **B2 Smart Daily Report Auto-Fill**, Unclear who benefits from this.
 - **B8 Fleet Analytics Manager View**, Unclear if current reporting suite is insufficient.
+
+![Screenshot of the roadmap](roadmap.png)
